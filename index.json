@@ -1,5 +1,14 @@
 [
   {
+    "slug": "claude-code-review-blast-29-11-26",
+    "title": "Anthropic takes the credit again!",
+    "date": "2026-11-29",
+    "summary": "Anthropic made Claude verify it's own code, it is reckless action that questions our role in writing software.",
+    "cover": "images/preview-29-11-26.PNG",
+    "body": "posts/29-11-26.md",
+    "tags": ["Blog", "Tech", "Programming"]
+  },
+  {
     "slug": "nexus-mods-sloppinated-29-10-2026",
     "title": "Nexus Mods newest mods, generative AI",
     "date": "2026-10-29",
