@@ -1,5 +1,14 @@
 [
   {
+    "slug": "ouroboros-10-12-26",
+    "title": "Competition that goes out of the scope.",
+    "date": "2026-12-10",
+    "summary": "Is our privacy at risk, should we be aware of every move that tech companies do?",
+    "cover": "images/oruoboros-ai-upscaled-10-12-26.jpg",
+    "body": "posts/10-12-26.md",
+    "tags": ["Blog", "Tech"]
+  },
+  {
     "slug": "claude-code-review-blast-29-11-26",
     "title": "Anthropic takes the credit again!",
     "date": "2026-11-29",
