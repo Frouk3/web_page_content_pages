@@ -1,12 +1,21 @@
 [
   {
+    "slug": "AI-overreliance-30-12-26",
+    "title": "The Cost of Convenience: Our Growing Overreliance on Generative AI",
+    "date": "2026-12-30",
+    "summary": "Overreliance will make us fruits, we don't want that, do we?",
+    "cover": "images/oh-my-days-30-12-26.png",
+    "body": "posts/30-12-26.md",
+    "tags": ["Blog", "Tech", "Programming", "Modding", "Artifical Intelligence"]
+  },
+  {
     "slug": "ouroboros-10-12-26",
     "title": "Competition that goes out of the scope.",
     "date": "2026-12-10",
     "summary": "Is our privacy at risk, should we be aware of every move that tech companies do?",
     "cover": "images/oruoboros-ai-upscaled-10-12-26.jpg",
     "body": "posts/10-12-26.md",
-    "tags": ["Blog", "Tech"]
+    "tags": ["Blog", "Tech", "Artifical Intelligence"]
   },
   {
     "slug": "claude-code-review-blast-29-11-26",
@@ -15,7 +24,7 @@
     "summary": "Anthropic made Claude verify it's own code, it is reckless action that questions our role in writing software.",
     "cover": "images/preview-29-11-26.PNG",
     "body": "posts/29-11-26.md",
-    "tags": ["Blog", "Tech", "Programming"]
+    "tags": ["Blog", "Tech", "Programming", "Artifical Intelligence"]
   },
   {
     "slug": "nexus-mods-sloppinated-29-10-2026",
@@ -24,7 +33,7 @@
     "summary": "Nexus Mods should be a independent website for hosting mods, however the policy about AI is not really applied to them, most importantly, it is allowed.",
     "cover": "images/nexus-mods-sloppinated-29-10-2026.jpg",
     "body": "posts/nexus-mods-sloppinated-29-10-2026.md",
-    "tags": ["Blog", "Tech", "Modding", "Programming"]
+    "tags": ["Blog", "Tech", "Modding", "Programming", "Artifical Intelligence"]
   },
   {
     "slug": "rust-rumble-26-25-10",
@@ -42,7 +51,7 @@
     "summary": "Relentless chase for power, never learning what's coming next...",
     "cover": "images/ai-dilemma-26.png",
     "body": "posts/ai-dilemma-26.md",
-    "tags": ["Blog", "Modding", "Tech"]
+    "tags": ["Blog", "Modding", "Tech", "Artifical Intelligence"]
   },
   {
     "slug": "funding-new-laptop",
